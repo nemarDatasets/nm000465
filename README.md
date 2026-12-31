@@ -56,9 +56,9 @@ release's numbers in an unknown unit.
 
 ## Task events and sub-128 channel types (fix-20261030, Oct 2026)
 
-**Task events are not in `events.tsv` yet.** The `events.tsv` files list the TDT epoc stores only (`Epoc`, `LATT`, `RATT`,
-`Tic2`, ... at the start of the file); they are not the task events. The go and stop stimuli and the responses can be
-rebuilt from the release with the authors' own import code (`functions/ImportRawData.m` in
+**Task events are in the stop-signal `events.tsv` files since version 1.0.4.** The TDT epoc stores of the source (`Epoc`,
+`LATT`, `RATT`, `Tic2`, ... at the start of the file) are not the task events. The go and stop stimuli and the responses
+were rebuilt from the release with the authors' own import code (`functions/ImportRawData.m` in
 `sourcedata/zenodo-4784092/functions.zip`): TTL up-flanks in `Inpt_RZ2_chn001` (samples where the channel exceeds 1,
 first sample of each run, minus 3 samples), one trigger per go trial and two per stop trial, matched in order to the
 trial table `trialseq` of `sourcedata/dryad-gf1vhhmq0/behav/Subject_<n>.mat` (columns of `Basicstop_columns.m`); the
