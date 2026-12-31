@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intraoperative STN/thalamic DBS-lead LFP with subgaleal sensorimotor strips during a stop-signal task (Diesburg, Greenlee & Wessel, 2021)",
-  "description": "Intraoperative local field potentials recorded from deep brain stimulation leads in the subthalamic nucleus or ventral intermediate thalamus, together with subgaleal strips over sensorimotor cortex. Patients undergoing DBS surgery performed an auditory stop-signal task and a go-only localizer. The dataset supports investigation of cortico-subcortical beta burst dynamics underlying movement cancellation, with 47 recordings from 23 subjects.",
-  "methods_description": "Recordings were made at University of Iowa Hospitals and Clinics (April 2018 to March 2020) using a TDT system with an RA16PA Medusa preamplifier and RA16LI headstage (hardware low-pass 7.5 kHz). Medtronic 3387 DBS leads and 4-, 6- or 8-contact subgaleal strips were used. Sampling rates were 2000 or 24000 Hz. Task triggers were captured as TTL pulses on analog input channels.",
+  "description": "Intracranial local field potentials were recorded intraoperatively during deep brain stimulation surgery from DBS leads in the subthalamic nucleus or ventral intermediate thalamus. Subgaleal strips over sensorimotor cortex were recorded simultaneously. Patients performed an auditory stop-signal task and a go-only localizer. The data show beta bursts in STN/thalamus on successful stop trials followed within about 50 ms by beta bursts over sensorimotor cortex. The dataset includes 47 recordings from 23 subjects.",
+  "methods_description": "Recordings were acquired at the University of Iowa Hospitals and Clinics between April 2018 and March 2020 using a TDT system with an RA16PA Medusa preamplifier and RA16LI headstage (hardware low-pass 7.5 kHz). Medtronic 3387 DBS leads were placed in the STN or VIM, with 4-, 6- or 8-contact subgaleal strips over sensorimotor cortex. Sampling rates were 2000 or 24000 Hz. Task triggers were recorded as TTL pulses on analog input channels.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,6 +16,9 @@
     }
   },
   "keywords": [
+    {
+      "term": "intracranial LFP"
+    },
     {
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
@@ -32,23 +35,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
     },
     {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
-    },
-    {
-      "term": "Essential Tremor",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020329"
-    },
-    {
-      "term": "intracranial LFP"
-    },
-    {
       "term": "beta bursts"
     },
     {
       "term": "stop-signal task"
+    },
+    {
+      "term": "response inhibition"
     }
   ],
   "related_identifiers": [
@@ -119,8 +112,7 @@
     ".txt",
     ".vhdr",
     ".vmrk",
-    ".yml",
     ".zip"
   ],
-  "source_hash": "c07279bd876819e73ec70054d567ee36545c9c9935637398e8aef52e64a2e9ec"
+  "source_hash": "80815cc79d4a7a1323dcc447da64b01d4667d9462c9fec717b1a79c7461405a5"
 }
